@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bangers&family=Montserrat:ital,wght@0,100..900;1,100..900&family=MuseoModerno:ital,wght@0,100..900;1,100..900&family=Quicksand&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sriracha&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css" />
+    <title>Score Keeper</title>
+</head>
+
+<body>
+    <section class="section">
+        <div class="container">
+            <div class="columns">
+                <div class="column is-half is-offset-one-quarter">
+                    <div class="card">
+                        <div class="card-image">
+                            <figure class="image is-2by1">
+                                <img src="./img/pingpong.png" alt="" />
+                            </figure>
+                        </div>
+                        <header class="card-header">
+                            <p class="card-header-title">Ping Pong - Score Keeper</p>
+                        </header>
+                        <div class="card-content">
+                            <div class="content">
+                                <h1 class="title is-1">
+                                    <span id="p1Display">0</span> to
+                                    <span id="p2Display">0</span>
+                                </h1>
+                                <p class="subtitle">Select winning score, then use the buttons to play</p>
+
+                                <label for="playTo" class="label is-large is-inline">Playing To</label>
+                                <div class="select is-rounded">
+                                    <select name="" id="playTo">
+                                        <option value="5">5</option>
+                                        <option value="10">10</option>
+                                        <option value="15">15</option>
+                                        <option value="20">20</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- BOTONES DEL JUEGO -->
+                        <footer class="card-footer">
+                            <button id="p1Button" class="is-primary button card-footer-item is-large">
+                                +1 Player one
+                            </button>
+                            <button id="p2Button" class="is-info button card-footer-item is-large">
+                                +1 Player two
+                            </button>
+                            <button id="resetButton" class="is-danger button card-footer-item is-large">
+                                Reset
+                            </button>
+                        </footer>
+
+                        <!-- SECCIÓN DE JUGADORES (separada del footer) -->
+                        <div class="card-content">
+                            <div class="content">
+                                <h4 class="title is-4">Add Players</h4>
+
+                                <div class="field is-grouped">
+                                    <div class="control is-expanded">
+                                        <input id="playerID1" class="input is-success" type="text"
+                                            placeholder="Player one name" />
+                                    </div>
+                                    <div class="control is-expanded">
+                                        <input id="playerID2" class="input is-info" type="text"
+                                            placeholder="Player two name" />
+                                    </div>
+                                    <div class="control">
+                                        <button id="addBtn" class="button is-primary">Add</button>
+                                    </div>
+                                </div>
+
+                                <!-- LISTA DE JUGADORES -->
+                                <div class="content">
+                                    <h5 class="title is-5">Players List:</h5>
+                                    <ul id="playersList" class="content">
+                                        <!-- Aquí aparecerán tus <li> -->
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="./js/app.js"></script>
+</body>
+
+</html>
